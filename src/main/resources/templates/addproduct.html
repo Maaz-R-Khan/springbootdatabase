@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Product</title>
+
+</head>
+<body>
+<form action="/insert" method="post" th:object="${product}">
+    <input type="text" th:field="*{name}" placeholder="Name" required />
+    <input type="number" th:field="*{price}" placeholder="Price" required />
+    <input type="text" th:field="*{name}" placeholder="Name" required />
+    <button type="submit">Add</button>
+</form>
+
+
+</body>
+</html>
